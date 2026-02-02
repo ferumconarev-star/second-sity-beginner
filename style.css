@@ -1,0 +1,103 @@
+body{
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cart{
+    width: 400px;
+    height: 500px;
+    background-color: #fff;
+    border-radius: 15px;
+    border: 2px solid black;
+    box-sizing: border-box;
+    box-shadow: 8px 8px 1px rgba(0, 0, 0, 0.9);
+    padding: 20px;
+    
+    
+}
+
+.cart__img{
+    width: 100%;
+    height: 210px;
+    background: url(image/illustration-article.svg) center/cover no-repeat;
+    border-radius: 10px;
+}
+
+.cart__div-learning{
+    font-family: 'Outfit';
+    font-weight: bold;
+    font-size: 15px;
+    text-align: center;
+    background-color: hsl(47, 88%, 63%);;
+    width: 9vh;
+    line-height: 2;
+    border-radius: 5px;
+    margin: 13px 0px 13px 0px;
+
+}
+
+.cart__div-published{
+    font-family: 'Outfit';
+    font-weight: 400;
+}
+
+h1{
+    font-family: 'Outfit';
+    font-size: 30px;
+    line-height: 0.5;
+}
+
+.cart__div-secription{
+    font-family: 'Outfit';
+    color: hsl(0, 0%, 42%);
+}
+
+.cart__div-person{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin: 10px 0px 0px 0px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.cart_div-person-img{
+    width: 35px;
+    padding: 0px 10px 0px 0px;
+}
+
+@media (max-width: 430px){
+    .cart{
+        width: 300px;
+        height: 380px;
+    }
+    .cart__img{
+        height: 180px;
+    }
+    .cart__div-learning{
+        font-size: 13px;
+    }
+    h1{
+        font-size: 15px;
+    }
+    .cart__div-published{
+        font-size: 10px;
+    }
+    .cart__div-secription{
+        font-size: 10px;
+    }
+    .cart__div-person{
+        font-size: 14px;
+        margin: 8px 0px 0px 0px;
+    }
+    .cart_div-person-img{
+        width: 27px;
+    }
+}
+
